@@ -1,0 +1,4 @@
+import http from 'http';import fs from 'fs';import path from 'path';
+const root=path.dirname(process.argv[1]);const OUT={'/save/design':path.join(root,'read-money-design.json')};
+http.createServer((q,r)=>{if(q.method==='POST'&&OUT[q.url]){const c=[];q.on('data',d=>c.push(d));q.on('end',()=>{fs.writeFileSync(OUT[q.url],Buffer.concat(c));r.end('saved')});return}
+const f=path.join(root,path.normalize(decodeURIComponent(q.url.split('?')[0])).replace(/^[\\/]+/,'')||'preview.html');if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end('not found')}r.writeHead(200,{'content-type':f.endsWith('.html')?'text/html; charset=utf-8':'text/plain; charset=utf-8','cache-control':'no-store'});fs.createReadStream(f).pipe(r)}).listen(4517,'127.0.0.1',()=>console.log('ready on 4517'));

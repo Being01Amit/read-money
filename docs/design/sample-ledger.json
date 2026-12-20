@@ -1,0 +1,3198 @@
+{
+ "label": "SAMPLE DATA. Every person, shop and amount here is made up for the design. None of it comes from real alerts.",
+ "today": "2026-12-15",
+ "rules": "Spending = expenses minus refunds. Transfers and held items are left out. Unfinished periods compare the same number of days.",
+ "payments": [
+  {
+   "date": "2026-11-01",
+   "time": "10:10",
+   "type": "Expense",
+   "amountRupees": 12000,
+   "merchant": "K. Raman",
+   "category": "Home",
+   "account": "HDFC Bank",
+   "paidWith": "Without an app",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "note": "Rent",
+   "id": "S001"
+  },
+  {
+   "date": "2026-11-01",
+   "time": "17:05",
+   "type": "Expense",
+   "amountRupees": 1290,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S002"
+  },
+  {
+   "date": "2026-11-02",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S003"
+  },
+  {
+   "date": "2026-11-02",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S004"
+  },
+  {
+   "date": "2026-11-02",
+   "time": "09:30",
+   "type": "Income",
+   "amountRupees": 58000,
+   "merchant": "Salary",
+   "category": "Salary",
+   "account": "HDFC Bank",
+   "paidWith": "Without an app",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S005"
+  },
+  {
+   "date": "2026-11-03",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S006"
+  },
+  {
+   "date": "2026-11-03",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S007"
+  },
+  {
+   "date": "2026-11-03",
+   "time": "21:00",
+   "type": "Transfer",
+   "amountRupees": 10000,
+   "merchant": "To own Kotak Bank",
+   "category": null,
+   "account": "HDFC Bank",
+   "paidWith": null,
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Kotak Bank",
+   "id": "S008"
+  },
+  {
+   "date": "2026-11-04",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S009"
+  },
+  {
+   "date": "2026-11-04",
+   "time": "20:40",
+   "type": "Expense",
+   "amountRupees": 980,
+   "merchant": "Saffron Kitchen",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S010"
+  },
+  {
+   "date": "2026-11-05",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S011"
+  },
+  {
+   "date": "2026-11-05",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S012"
+  },
+  {
+   "date": "2026-11-05",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S013"
+  },
+  {
+   "date": "2026-11-05",
+   "time": "18:25",
+   "type": "Expense",
+   "amountRupees": 430,
+   "merchant": "Lakshmi Medicals",
+   "category": "Health",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S014"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S015"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "19:10",
+   "type": "Expense",
+   "amountRupees": 3200,
+   "merchant": "Home Needs",
+   "category": "Shopping",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "note": "Festival gifts",
+   "id": "S016"
+  },
+  {
+   "date": "2026-11-06",
+   "time": "21:15",
+   "type": "Expense",
+   "amountRupees": 120,
+   "merchant": "Auto fare",
+   "category": "Travel",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S017"
+  },
+  {
+   "date": "2026-11-07",
+   "time": "10:30",
+   "type": "Expense",
+   "amountRupees": 910,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S018"
+  },
+  {
+   "date": "2026-11-07",
+   "time": "12:00",
+   "type": "Expense",
+   "amountRupees": 1450,
+   "merchant": "Anand Mithai",
+   "category": "Food and drink",
+   "account": "HDFC Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "note": "Festival sweets",
+   "id": "S019"
+  },
+  {
+   "date": "2026-11-07",
+   "time": "18:30",
+   "type": "Expense",
+   "amountRupees": 620,
+   "merchant": "Cinema Star",
+   "category": "Entertainment",
+   "account": "HDFC Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S020"
+  },
+  {
+   "date": "2026-11-08",
+   "time": "10:00",
+   "type": "Transfer",
+   "amountRupees": 5200,
+   "merchant": "Kotak card bill",
+   "category": null,
+   "account": "Kotak Bank",
+   "paidWith": null,
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Kotak RuPay card",
+   "id": "S021"
+  },
+  {
+   "date": "2026-11-08",
+   "time": "14:00",
+   "type": "Expense",
+   "amountRupees": 1340,
+   "merchant": "Power board",
+   "category": "Bills",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S022"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S023"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S024"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "19:45",
+   "type": "Expense",
+   "amountRupees": 1299,
+   "merchant": "Urban Threads",
+   "category": "Shopping",
+   "account": "Kotak RuPay card",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S025"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S026"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S027"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "15:30",
+   "type": "Expense",
+   "amountRupees": 399,
+   "merchant": "MobileFirst recharge",
+   "category": "Bills",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S028"
+  },
+  {
+   "date": "2026-11-11",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S029"
+  },
+  {
+   "date": "2026-11-11",
+   "time": "18:10",
+   "type": "Expense",
+   "amountRupees": 1700,
+   "merchant": "Highway Fuels",
+   "category": "Travel",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S030"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S031"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S032"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S033"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "19:20",
+   "type": "Expense",
+   "amountRupees": 350,
+   "merchant": "Book Nook",
+   "category": "Shopping",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S034"
+  },
+  {
+   "date": "2026-11-13",
+   "time": "06:00",
+   "type": "Expense",
+   "amountRupees": 499,
+   "merchant": "StreamBox",
+   "category": "Entertainment",
+   "account": "Kotak RuPay card",
+   "paidWith": "Without an app",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S035"
+  },
+  {
+   "date": "2026-11-13",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S036"
+  },
+  {
+   "date": "2026-11-14",
+   "time": "10:40",
+   "type": "Expense",
+   "amountRupees": 1525,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S037"
+  },
+  {
+   "date": "2026-11-15",
+   "time": "11:00",
+   "type": "Transfer",
+   "amountRupees": 2000,
+   "merchant": "ATM withdrawal",
+   "category": null,
+   "account": "HDFC Bank",
+   "paidWith": null,
+   "method": "ATM",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Cash",
+   "id": "S038"
+  },
+  {
+   "date": "2026-11-15",
+   "time": "11:40",
+   "type": "Expense",
+   "amountRupees": 260,
+   "merchant": "Vegetable market",
+   "category": "Groceries",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S039"
+  },
+  {
+   "date": "2026-11-16",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S040"
+  },
+  {
+   "date": "2026-11-16",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S041"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S042"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S043"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S044"
+  },
+  {
+   "date": "2026-11-18",
+   "time": "19:10",
+   "type": "Expense",
+   "amountRupees": 780,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S045"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S046"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S047"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "12:00",
+   "type": "Refund",
+   "amountRupees": 350,
+   "merchant": "Book Nook",
+   "category": "Shopping",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "refundOf": "Book Nook, 12 Nov",
+   "id": "S048"
+  },
+  {
+   "date": "2026-11-19",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S049"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S050"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "12:00",
+   "type": "Income",
+   "amountRupees": 3000,
+   "merchant": "Freelance work",
+   "category": "Other income",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S051"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "20:30",
+   "type": "Expense",
+   "amountRupees": 760,
+   "merchant": "Saffron Kitchen",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S052"
+  },
+  {
+   "date": "2026-11-21",
+   "time": "17:30",
+   "type": "Expense",
+   "amountRupees": 1550,
+   "merchant": "Highway Fuels",
+   "category": "Travel",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S053"
+  },
+  {
+   "date": "2026-11-22",
+   "time": "11:00",
+   "type": "Expense",
+   "amountRupees": 1340,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S054"
+  },
+  {
+   "date": "2026-11-22",
+   "time": "16:20",
+   "type": "Expense",
+   "amountRupees": 500,
+   "merchant": "Suresh P.",
+   "category": "Uncategorised",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S055"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S056"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S057"
+  },
+  {
+   "date": "2026-11-24",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S058"
+  },
+  {
+   "date": "2026-11-24",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S059"
+  },
+  {
+   "date": "2026-11-24",
+   "time": "19:00",
+   "type": "Expense",
+   "amountRupees": 640,
+   "merchant": "Home Needs",
+   "category": "Shopping",
+   "account": "HDFC Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S060"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S061"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "18:40",
+   "type": "Expense",
+   "amountRupees": 310,
+   "merchant": "Lakshmi Medicals",
+   "category": "Health",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S062"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S063"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S064"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S065"
+  },
+  {
+   "date": "2026-11-27",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S066"
+  },
+  {
+   "date": "2026-11-27",
+   "time": "19:30",
+   "type": "Expense",
+   "amountRupees": 420,
+   "merchant": "Book Nook",
+   "category": "Shopping",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S067"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "10:20",
+   "type": "Expense",
+   "amountRupees": 1190,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S068"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "18:30",
+   "type": "Expense",
+   "amountRupees": 480,
+   "merchant": "Cinema Star",
+   "category": "Entertainment",
+   "account": "HDFC Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S069"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "11:30",
+   "type": "Expense",
+   "amountRupees": 280,
+   "merchant": "Vegetable market",
+   "category": "Groceries",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S070"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "20:40",
+   "type": "Expense",
+   "amountRupees": 890,
+   "merchant": "Saffron Kitchen",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S071"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S072"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S073"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S074"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:12",
+   "type": "Income",
+   "amountRupees": 58000,
+   "merchant": "Salary",
+   "category": "Salary",
+   "account": "HDFC Bank",
+   "paidWith": "Without an app",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S075"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:30",
+   "type": "Expense",
+   "amountRupees": 12000,
+   "merchant": "K. Raman",
+   "category": "Home",
+   "account": "HDFC Bank",
+   "paidWith": "Without an app",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "note": "Rent",
+   "id": "S076"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:15",
+   "type": "Expense",
+   "amountRupees": 612,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S077"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S078"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S079"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S080"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "21:00",
+   "type": "Transfer",
+   "amountRupees": 10000,
+   "merchant": "To own Kotak Bank",
+   "category": null,
+   "account": "HDFC Bank",
+   "paidWith": null,
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Kotak Bank",
+   "id": "S081"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S082"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S083"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "18:30",
+   "type": "Expense",
+   "amountRupees": 1249,
+   "merchant": "Lakshmi Medicals",
+   "category": "Health",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S084"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S085"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 220,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S086"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:45",
+   "type": "Expense",
+   "amountRupees": 860,
+   "merchant": "Saffron Kitchen",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S087"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "11:00",
+   "type": "Transfer",
+   "amountRupees": 2000,
+   "merchant": "ATM withdrawal",
+   "category": null,
+   "account": "HDFC Bank",
+   "paidWith": null,
+   "method": "ATM",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Cash",
+   "id": "S088"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "11:40",
+   "type": "Expense",
+   "amountRupees": 320,
+   "merchant": "Vegetable market",
+   "category": "Groceries",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S089"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:20",
+   "type": "Expense",
+   "amountRupees": 2499,
+   "merchant": "Urban Threads",
+   "category": "Shopping",
+   "account": "Kotak RuPay card",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S090"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "10:15",
+   "type": "Expense",
+   "amountRupees": 1436,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S091"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "type": "Expense",
+   "amountRupees": 540,
+   "merchant": "Cinema Star",
+   "category": "Entertainment",
+   "account": "HDFC Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S092"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "20:30",
+   "type": "Income",
+   "amountRupees": 270,
+   "merchant": "Arjun K.",
+   "category": "Other income",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "note": "Half of the cinema tickets",
+   "id": "S093"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S094"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S095"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:00",
+   "type": "Expense",
+   "amountRupees": 1180,
+   "merchant": "Power board",
+   "category": "Bills",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S096"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S097"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:05",
+   "type": "Transfer",
+   "amountRupees": 6400,
+   "merchant": "Kotak card bill",
+   "category": null,
+   "account": "Kotak Bank",
+   "paidWith": null,
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "counterAccount": "Kotak RuPay card",
+   "id": "S098"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S099"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:10",
+   "type": "Expense",
+   "amountRupees": 95,
+   "merchant": "Auto fare",
+   "category": "Travel",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S100"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S101"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "12:00",
+   "type": "Income",
+   "amountRupees": 4500,
+   "merchant": "Freelance work",
+   "category": "Other income",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "Bank transfer",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S102"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "19:30",
+   "type": "Expense",
+   "amountRupees": 735,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S103"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S104"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S105"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:30",
+   "type": "Expense",
+   "amountRupees": 399,
+   "merchant": "MobileFirst recharge",
+   "category": "Bills",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S106"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "11:00",
+   "type": "Refund",
+   "amountRupees": 799,
+   "merchant": "Urban Threads",
+   "category": "Shopping",
+   "account": "Kotak RuPay card",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "refundOf": "Urban Threads, 5 Dec",
+   "id": "S107"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "19:00",
+   "type": "Expense",
+   "amountRupees": 265,
+   "merchant": "Book Nook",
+   "category": "Shopping",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S108"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:30",
+   "type": "Expense",
+   "amountRupees": 1120,
+   "merchant": "Saffron Kitchen",
+   "category": "Food and drink",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S109"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "10:20",
+   "type": "Expense",
+   "amountRupees": 890,
+   "merchant": "Green Leaf Grocers",
+   "category": "Groceries",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S110"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "12:30",
+   "type": "Expense",
+   "amountRupees": 300,
+   "merchant": "Suresh P.",
+   "category": "Uncategorised",
+   "account": "Indian Overseas Bank",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S111"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "18:40",
+   "type": "Expense",
+   "amountRupees": 1650,
+   "merchant": "Highway Fuels",
+   "category": "Travel",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S112"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "06:00",
+   "type": "Expense",
+   "amountRupees": 499,
+   "merchant": "StreamBox",
+   "category": "Entertainment",
+   "account": "Kotak RuPay card",
+   "paidWith": "Without an app",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S113"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "11:10",
+   "type": "Expense",
+   "amountRupees": 240,
+   "merchant": "Vegetable market",
+   "category": "Groceries",
+   "account": "Cash",
+   "paidWith": "Without an app",
+   "method": "Cash",
+   "status": "Confirmed",
+   "origin": "Typed in",
+   "id": "S114"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S115"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S116"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "13:05",
+   "type": "Expense",
+   "amountRupees": 180,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S117"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:20",
+   "type": "Expense",
+   "amountRupees": 1875,
+   "merchant": "Home Needs",
+   "category": "Shopping",
+   "account": "HDFC Bank",
+   "paidWith": "Samsung Pay",
+   "method": "Card",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S118"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "08:40",
+   "type": "Expense",
+   "amountRupees": 40,
+   "merchant": "Corner Tea Stall",
+   "category": "Food and drink",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S119"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:20",
+   "type": "Expense",
+   "amountRupees": 45,
+   "merchant": "City Metro",
+   "category": "Travel",
+   "account": "Kotak Bank",
+   "paidWith": "Paytm",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S120"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:30",
+   "type": "Expense",
+   "amountRupees": 280,
+   "merchant": "Priya S.",
+   "category": "Uncategorised",
+   "account": "Kotak Bank",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Needs review",
+   "origin": "Captured",
+   "reviewReason": "Category missing",
+   "id": "S121"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:04",
+   "type": "Expense",
+   "amountRupees": 220,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Confirmed",
+   "origin": "Captured",
+   "id": "S122"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:06",
+   "type": "Expense",
+   "amountRupees": 220,
+   "merchant": "Nandini Tiffins",
+   "category": "Food and drink",
+   "account": "Kotak RuPay card",
+   "paidWith": "Google Pay",
+   "method": "UPI",
+   "status": "Held",
+   "origin": "Captured",
+   "reviewReason": "May be the same payment as 13:04",
+   "id": "S123"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:10",
+   "type": "Expense",
+   "amountRupees": 335,
+   "merchant": "NTB",
+   "category": "Uncategorised",
+   "account": "Kotak RuPay card",
+   "paidWith": "App not known",
+   "method": "UPI",
+   "status": "Needs review",
+   "origin": "Captured",
+   "reviewReason": "Shop shown only as a code",
+   "id": "S124"
+  }
+ ],
+ "figures": {
+  "Day": {
+   "from": "2026-12-15",
+   "to": "2026-12-15",
+   "compareFrom": "2026-12-14",
+   "compareTo": "2026-12-14",
+   "spent": 920,
+   "received": 0,
+   "net": -920,
+   "previousSpent": 2140,
+   "previousReceived": 0,
+   "change": -1220,
+   "payments": 5,
+   "needsReview": {
+    "count": 2,
+    "amount": 615
+   },
+   "categories": [
+    {
+     "name": "Uncategorised",
+     "payments": 2,
+     "spent": 615,
+     "received": 0,
+     "refunds": 0,
+     "usual": 307.5,
+     "share": 67,
+     "previous": 0
+    },
+    {
+     "name": "Food and drink",
+     "payments": 2,
+     "spent": 260,
+     "received": 0,
+     "refunds": 0,
+     "usual": 130,
+     "share": 28,
+     "previous": 220
+    },
+    {
+     "name": "Travel",
+     "payments": 1,
+     "spent": 45,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 5,
+     "previous": 45
+    },
+    {
+     "name": "Shopping",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0,
+     "previous": 1875
+    }
+   ],
+   "accounts": [
+    {
+     "name": "Kotak Bank",
+     "payments": 3,
+     "spent": 365,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 40
+    },
+    {
+     "name": "HDFC Bank",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "Kotak RuPay card",
+     "payments": 2,
+     "spent": 555,
+     "received": 0,
+     "refunds": 0,
+     "usual": 277.5,
+     "share": 60
+    },
+    {
+     "name": "Indian Overseas Bank",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "Cash",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    }
+   ],
+   "apps": [
+    {
+     "name": "Google Pay",
+     "payments": 3,
+     "spent": 540,
+     "received": 0,
+     "refunds": 0,
+     "usual": 220,
+     "share": 59
+    },
+    {
+     "name": "Paytm",
+     "payments": 1,
+     "spent": 45,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 5
+    },
+    {
+     "name": "Samsung Pay",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "Without an app",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "App not known",
+     "payments": 1,
+     "spent": 335,
+     "received": 0,
+     "refunds": 0,
+     "usual": 335,
+     "share": 36
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-12-15",
+     "dow": "T",
+     "spent": 920,
+     "received": 0
+    }
+   ],
+   "previousDays": [
+    {
+     "date": "2026-12-14",
+     "dow": "M",
+     "spent": 2140,
+     "received": 0
+    }
+   ],
+   "appByAccount": [
+    {
+     "app": "Google Pay",
+     "Kotak Bank": 2,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Paytm",
+     "Kotak Bank": 1,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Samsung Pay",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Without an app",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "App not known",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    }
+   ],
+   "largest": [
+    {
+     "merchant": "NTB",
+     "date": "2026-12-15",
+     "amount": 335,
+     "category": "Uncategorised",
+     "usualForCategory": 300
+    },
+    {
+     "merchant": "Priya S.",
+     "date": "2026-12-15",
+     "amount": 280,
+     "category": "Uncategorised",
+     "usualForCategory": 335
+    },
+    {
+     "merchant": "Nandini Tiffins",
+     "date": "2026-12-15",
+     "amount": 220,
+     "category": "Food and drink",
+     "usualForCategory": 40
+    },
+    {
+     "merchant": "City Metro",
+     "date": "2026-12-15",
+     "amount": 45,
+     "category": "Travel",
+     "usualForCategory": 45
+    },
+    {
+     "merchant": "Corner Tea Stall",
+     "date": "2026-12-15",
+     "amount": 40,
+     "category": "Food and drink",
+     "usualForCategory": 180
+    }
+   ]
+  },
+  "Week": {
+   "from": "2026-12-14",
+   "to": "2026-12-15",
+   "compareFrom": "2026-12-07",
+   "compareTo": "2026-12-08",
+   "spent": 3060,
+   "received": 0,
+   "net": -3060,
+   "previousSpent": 1585,
+   "previousReceived": 0,
+   "change": 1475,
+   "payments": 9,
+   "needsReview": {
+    "count": 2,
+    "amount": 615
+   },
+   "categories": [
+    {
+     "name": "Shopping",
+     "payments": 1,
+     "spent": 1875,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1875,
+     "share": 61,
+     "previous": 0
+    },
+    {
+     "name": "Uncategorised",
+     "payments": 2,
+     "spent": 615,
+     "received": 0,
+     "refunds": 0,
+     "usual": 307.5,
+     "share": 20,
+     "previous": 0
+    },
+    {
+     "name": "Food and drink",
+     "payments": 4,
+     "spent": 480,
+     "received": 0,
+     "refunds": 0,
+     "usual": 110,
+     "share": 16,
+     "previous": 220
+    },
+    {
+     "name": "Travel",
+     "payments": 2,
+     "spent": 90,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 3,
+     "previous": 185
+    },
+    {
+     "name": "Bills",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0,
+     "previous": 1180
+    }
+   ],
+   "accounts": [
+    {
+     "name": "Kotak Bank",
+     "payments": 6,
+     "spent": 630,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 21
+    },
+    {
+     "name": "HDFC Bank",
+     "payments": 1,
+     "spent": 1875,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1875,
+     "share": 61
+    },
+    {
+     "name": "Kotak RuPay card",
+     "payments": 2,
+     "spent": 555,
+     "received": 0,
+     "refunds": 0,
+     "usual": 277.5,
+     "share": 18
+    },
+    {
+     "name": "Indian Overseas Bank",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "Cash",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    }
+   ],
+   "apps": [
+    {
+     "name": "Google Pay",
+     "payments": 5,
+     "spent": 760,
+     "received": 0,
+     "refunds": 0,
+     "usual": 180,
+     "share": 25
+    },
+    {
+     "name": "Paytm",
+     "payments": 2,
+     "spent": 90,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 3
+    },
+    {
+     "name": "Samsung Pay",
+     "payments": 1,
+     "spent": 1875,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1875,
+     "share": 61
+    },
+    {
+     "name": "Without an app",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0
+    },
+    {
+     "name": "App not known",
+     "payments": 1,
+     "spent": 335,
+     "received": 0,
+     "refunds": 0,
+     "usual": 335,
+     "share": 11
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-12-14",
+     "dow": "M",
+     "spent": 2140,
+     "received": 0
+    },
+    {
+     "date": "2026-12-15",
+     "dow": "T",
+     "spent": 920,
+     "received": 0
+    }
+   ],
+   "previousDays": [
+    {
+     "date": "2026-12-07",
+     "dow": "M",
+     "spent": 1265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-08",
+     "dow": "T",
+     "spent": 320,
+     "received": 0
+    }
+   ],
+   "appByAccount": [
+    {
+     "app": "Google Pay",
+     "Kotak Bank": 4,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Paytm",
+     "Kotak Bank": 2,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Samsung Pay",
+     "Kotak Bank": 0,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Without an app",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "App not known",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    }
+   ],
+   "largest": [
+    {
+     "merchant": "Home Needs",
+     "date": "2026-12-14",
+     "amount": 1875,
+     "category": "Shopping",
+     "usualForCategory": 640
+    },
+    {
+     "merchant": "NTB",
+     "date": "2026-12-15",
+     "amount": 335,
+     "category": "Uncategorised",
+     "usualForCategory": 300
+    },
+    {
+     "merchant": "Priya S.",
+     "date": "2026-12-15",
+     "amount": 280,
+     "category": "Uncategorised",
+     "usualForCategory": 335
+    },
+    {
+     "merchant": "Nandini Tiffins",
+     "date": "2026-12-15",
+     "amount": 220,
+     "category": "Food and drink",
+     "usualForCategory": 40
+    },
+    {
+     "merchant": "Nandini Tiffins",
+     "date": "2026-12-14",
+     "amount": 180,
+     "category": "Food and drink",
+     "usualForCategory": 40
+    }
+   ]
+  },
+  "Month": {
+   "from": "2026-12-01",
+   "to": "2026-12-15",
+   "compareFrom": "2026-11-01",
+   "compareTo": "2026-11-15",
+   "spent": 30380,
+   "received": 62770,
+   "net": 32390,
+   "previousSpent": 29692,
+   "previousReceived": 58000,
+   "change": 688,
+   "payments": 43,
+   "needsReview": {
+    "count": 2,
+    "amount": 615
+   },
+   "categories": [
+    {
+     "name": "Home",
+     "payments": 1,
+     "spent": 12000,
+     "received": 0,
+     "refunds": 0,
+     "usual": 12000,
+     "share": 40,
+     "previous": 12000
+    },
+    {
+     "name": "Groceries",
+     "payments": 6,
+     "spent": 4233,
+     "received": 0,
+     "refunds": 0,
+     "usual": 673.5,
+     "share": 14,
+     "previous": 3985
+    },
+    {
+     "name": "Shopping",
+     "payments": 3,
+     "spent": 3840,
+     "received": 0,
+     "refunds": 799,
+     "usual": 1875,
+     "share": 13,
+     "previous": 4849
+    },
+    {
+     "name": "Food and drink",
+     "payments": 15,
+     "spent": 3420,
+     "received": 0,
+     "refunds": 0,
+     "usual": 180,
+     "share": 11,
+     "previous": 3390
+    },
+    {
+     "name": "Travel",
+     "payments": 10,
+     "spent": 2105,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 7,
+     "previous": 2180
+    },
+    {
+     "name": "Bills",
+     "payments": 2,
+     "spent": 1579,
+     "received": 0,
+     "refunds": 0,
+     "usual": 789.5,
+     "share": 5,
+     "previous": 1739
+    },
+    {
+     "name": "Health",
+     "payments": 1,
+     "spent": 1249,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1249,
+     "share": 4,
+     "previous": 430
+    },
+    {
+     "name": "Entertainment",
+     "payments": 2,
+     "spent": 1039,
+     "received": 0,
+     "refunds": 0,
+     "usual": 519.5,
+     "share": 3,
+     "previous": 1119
+    },
+    {
+     "name": "Uncategorised",
+     "payments": 3,
+     "spent": 915,
+     "received": 0,
+     "refunds": 0,
+     "usual": 300,
+     "share": 3,
+     "previous": 0
+    }
+   ],
+   "accounts": [
+    {
+     "name": "Kotak Bank",
+     "payments": 23,
+     "spent": 3386,
+     "received": 270,
+     "refunds": 0,
+     "usual": 45,
+     "share": 11
+    },
+    {
+     "name": "HDFC Bank",
+     "payments": 6,
+     "spent": 18434,
+     "received": 58000,
+     "refunds": 0,
+     "usual": 1449.5,
+     "share": 61
+    },
+    {
+     "name": "Kotak RuPay card",
+     "payments": 8,
+     "spent": 6160,
+     "received": 0,
+     "refunds": 799,
+     "usual": 679.5,
+     "share": 20
+    },
+    {
+     "name": "Indian Overseas Bank",
+     "payments": 3,
+     "spent": 1745,
+     "received": 4500,
+     "refunds": 0,
+     "usual": 300,
+     "share": 6
+    },
+    {
+     "name": "Cash",
+     "payments": 3,
+     "spent": 655,
+     "received": 0,
+     "refunds": 0,
+     "usual": 240,
+     "share": 2
+    }
+   ],
+   "apps": [
+    {
+     "name": "Google Pay",
+     "payments": 19,
+     "spent": 5933,
+     "received": 270,
+     "refunds": 0,
+     "usual": 180,
+     "share": 20
+    },
+    {
+     "name": "Paytm",
+     "payments": 10,
+     "spent": 1619,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 5
+    },
+    {
+     "name": "Samsung Pay",
+     "payments": 5,
+     "spent": 7594,
+     "received": 0,
+     "refunds": 799,
+     "usual": 1650,
+     "share": 25
+    },
+    {
+     "name": "Without an app",
+     "payments": 5,
+     "spent": 13154,
+     "received": 58000,
+     "refunds": 0,
+     "usual": 320,
+     "share": 43
+    },
+    {
+     "name": "App not known",
+     "payments": 4,
+     "spent": 2080,
+     "received": 4500,
+     "refunds": 0,
+     "usual": 317.5,
+     "share": 7
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-12-01",
+     "dow": "T",
+     "spent": 12652,
+     "received": 58000
+    },
+    {
+     "date": "2026-12-02",
+     "dow": "W",
+     "spent": 265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-03",
+     "dow": "T",
+     "spent": 1334,
+     "received": 0
+    },
+    {
+     "date": "2026-12-04",
+     "dow": "F",
+     "spent": 1125,
+     "received": 0
+    },
+    {
+     "date": "2026-12-05",
+     "dow": "S",
+     "spent": 2819,
+     "received": 0
+    },
+    {
+     "date": "2026-12-06",
+     "dow": "S",
+     "spent": 1976,
+     "received": 270
+    },
+    {
+     "date": "2026-12-07",
+     "dow": "M",
+     "spent": 1265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-08",
+     "dow": "T",
+     "spent": 320,
+     "received": 0
+    },
+    {
+     "date": "2026-12-09",
+     "dow": "W",
+     "spent": 775,
+     "received": 4500
+    },
+    {
+     "date": "2026-12-10",
+     "dow": "T",
+     "spent": 624,
+     "received": 0
+    },
+    {
+     "date": "2026-12-11",
+     "dow": "F",
+     "spent": 586,
+     "received": 0
+    },
+    {
+     "date": "2026-12-12",
+     "dow": "S",
+     "spent": 2840,
+     "received": 0
+    },
+    {
+     "date": "2026-12-13",
+     "dow": "S",
+     "spent": 739,
+     "received": 0
+    },
+    {
+     "date": "2026-12-14",
+     "dow": "M",
+     "spent": 2140,
+     "received": 0
+    },
+    {
+     "date": "2026-12-15",
+     "dow": "T",
+     "spent": 920,
+     "received": 0
+    }
+   ],
+   "previousDays": [
+    {
+     "date": "2026-11-01",
+     "dow": "S",
+     "spent": 13290,
+     "received": 0
+    },
+    {
+     "date": "2026-11-02",
+     "dow": "M",
+     "spent": 85,
+     "received": 58000
+    },
+    {
+     "date": "2026-11-03",
+     "dow": "T",
+     "spent": 220,
+     "received": 0
+    },
+    {
+     "date": "2026-11-04",
+     "dow": "W",
+     "spent": 1025,
+     "received": 0
+    },
+    {
+     "date": "2026-11-05",
+     "dow": "T",
+     "spent": 695,
+     "received": 0
+    },
+    {
+     "date": "2026-11-06",
+     "dow": "F",
+     "spent": 3365,
+     "received": 0
+    },
+    {
+     "date": "2026-11-07",
+     "dow": "S",
+     "spent": 2980,
+     "received": 0
+    },
+    {
+     "date": "2026-11-08",
+     "dow": "S",
+     "spent": 1340,
+     "received": 0
+    },
+    {
+     "date": "2026-11-09",
+     "dow": "M",
+     "spent": 1384,
+     "received": 0
+    },
+    {
+     "date": "2026-11-10",
+     "dow": "T",
+     "spent": 619,
+     "received": 0
+    },
+    {
+     "date": "2026-11-11",
+     "dow": "W",
+     "spent": 1745,
+     "received": 0
+    },
+    {
+     "date": "2026-11-12",
+     "dow": "T",
+     "spent": 615,
+     "received": 0
+    },
+    {
+     "date": "2026-11-13",
+     "dow": "F",
+     "spent": 544,
+     "received": 0
+    },
+    {
+     "date": "2026-11-14",
+     "dow": "S",
+     "spent": 1525,
+     "received": 0
+    },
+    {
+     "date": "2026-11-15",
+     "dow": "S",
+     "spent": 260,
+     "received": 0
+    }
+   ],
+   "appByAccount": [
+    {
+     "app": "Google Pay",
+     "Kotak Bank": 14,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 4,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Paytm",
+     "Kotak Bank": 9,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Samsung Pay",
+     "Kotak Bank": 0,
+     "HDFC Bank": 4,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Without an app",
+     "Kotak Bank": 0,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 3
+    },
+    {
+     "app": "App not known",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 3,
+     "Cash": 0
+    }
+   ],
+   "largest": [
+    {
+     "merchant": "K. Raman",
+     "date": "2026-12-01",
+     "amount": 12000,
+     "category": "Home",
+     "usualForCategory": 12000
+    },
+    {
+     "merchant": "Urban Threads",
+     "date": "2026-12-05",
+     "amount": 2499,
+     "category": "Shopping",
+     "usualForCategory": 640
+    },
+    {
+     "merchant": "Home Needs",
+     "date": "2026-12-14",
+     "amount": 1875,
+     "category": "Shopping",
+     "usualForCategory": 640
+    },
+    {
+     "merchant": "Highway Fuels",
+     "date": "2026-12-12",
+     "amount": 1650,
+     "category": "Travel",
+     "usualForCategory": 45
+    },
+    {
+     "merchant": "Green Leaf Grocers",
+     "date": "2026-12-06",
+     "amount": 1436,
+     "category": "Groceries",
+     "usualForCategory": 780
+    }
+   ]
+  },
+  "Custom": {
+   "from": "2026-12-01",
+   "to": "2026-12-10",
+   "compareFrom": "2026-11-21",
+   "compareTo": "2026-11-30",
+   "spent": 23155,
+   "received": 62770,
+   "net": 39615,
+   "previousSpent": 8345,
+   "previousReceived": 0,
+   "change": 14810,
+   "payments": 27,
+   "needsReview": {
+    "count": 0,
+    "amount": 0
+   },
+   "categories": [
+    {
+     "name": "Home",
+     "payments": 1,
+     "spent": 12000,
+     "received": 0,
+     "refunds": 0,
+     "usual": 12000,
+     "share": 52,
+     "previous": 0
+    },
+    {
+     "name": "Groceries",
+     "payments": 4,
+     "spent": 3103,
+     "received": 0,
+     "refunds": 0,
+     "usual": 673.5,
+     "share": 13,
+     "previous": 2810
+    },
+    {
+     "name": "Shopping",
+     "payments": 1,
+     "spent": 2499,
+     "received": 0,
+     "refunds": 0,
+     "usual": 2499,
+     "share": 11,
+     "previous": 1060
+    },
+    {
+     "name": "Food and drink",
+     "payments": 10,
+     "spent": 1820,
+     "received": 0,
+     "refunds": 0,
+     "usual": 110,
+     "share": 8,
+     "previous": 1410
+    },
+    {
+     "name": "Bills",
+     "payments": 2,
+     "spent": 1579,
+     "received": 0,
+     "refunds": 0,
+     "usual": 789.5,
+     "share": 7,
+     "previous": 0
+    },
+    {
+     "name": "Health",
+     "payments": 1,
+     "spent": 1249,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1249,
+     "share": 5,
+     "previous": 310
+    },
+    {
+     "name": "Entertainment",
+     "payments": 1,
+     "spent": 540,
+     "received": 0,
+     "refunds": 0,
+     "usual": 540,
+     "share": 2,
+     "previous": 480
+    },
+    {
+     "name": "Travel",
+     "payments": 7,
+     "spent": 365,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 2,
+     "previous": 1775
+    },
+    {
+     "name": "Uncategorised",
+     "payments": 0,
+     "spent": 0,
+     "received": 0,
+     "refunds": 0,
+     "usual": 0,
+     "share": 0,
+     "previous": 500
+    }
+   ],
+   "accounts": [
+    {
+     "name": "Kotak Bank",
+     "payments": 17,
+     "spent": 2756,
+     "received": 270,
+     "refunds": 0,
+     "usual": 45,
+     "share": 12
+    },
+    {
+     "name": "HDFC Bank",
+     "payments": 3,
+     "spent": 13789,
+     "received": 58000,
+     "refunds": 0,
+     "usual": 1249,
+     "share": 59
+    },
+    {
+     "name": "Kotak RuPay card",
+     "payments": 4,
+     "spent": 5015,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1148,
+     "share": 22
+    },
+    {
+     "name": "Indian Overseas Bank",
+     "payments": 1,
+     "spent": 1180,
+     "received": 4500,
+     "refunds": 0,
+     "usual": 1180,
+     "share": 5
+    },
+    {
+     "name": "Cash",
+     "payments": 2,
+     "spent": 415,
+     "received": 0,
+     "refunds": 0,
+     "usual": 207.5,
+     "share": 2
+    }
+   ],
+   "apps": [
+    {
+     "name": "Google Pay",
+     "payments": 13,
+     "spent": 4283,
+     "received": 270,
+     "refunds": 0,
+     "usual": 180,
+     "share": 18
+    },
+    {
+     "name": "Paytm",
+     "payments": 8,
+     "spent": 1529,
+     "received": 0,
+     "refunds": 0,
+     "usual": 45,
+     "share": 7
+    },
+    {
+     "name": "Samsung Pay",
+     "payments": 2,
+     "spent": 3748,
+     "received": 0,
+     "refunds": 0,
+     "usual": 1874,
+     "share": 16
+    },
+    {
+     "name": "Without an app",
+     "payments": 3,
+     "spent": 12415,
+     "received": 58000,
+     "refunds": 0,
+     "usual": 320,
+     "share": 54
+    },
+    {
+     "name": "App not known",
+     "payments": 1,
+     "spent": 1180,
+     "received": 4500,
+     "refunds": 0,
+     "usual": 1180,
+     "share": 5
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-12-01",
+     "dow": "T",
+     "spent": 12652,
+     "received": 58000
+    },
+    {
+     "date": "2026-12-02",
+     "dow": "W",
+     "spent": 265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-03",
+     "dow": "T",
+     "spent": 1334,
+     "received": 0
+    },
+    {
+     "date": "2026-12-04",
+     "dow": "F",
+     "spent": 1125,
+     "received": 0
+    },
+    {
+     "date": "2026-12-05",
+     "dow": "S",
+     "spent": 2819,
+     "received": 0
+    },
+    {
+     "date": "2026-12-06",
+     "dow": "S",
+     "spent": 1976,
+     "received": 270
+    },
+    {
+     "date": "2026-12-07",
+     "dow": "M",
+     "spent": 1265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-08",
+     "dow": "T",
+     "spent": 320,
+     "received": 0
+    },
+    {
+     "date": "2026-12-09",
+     "dow": "W",
+     "spent": 775,
+     "received": 4500
+    },
+    {
+     "date": "2026-12-10",
+     "dow": "T",
+     "spent": 624,
+     "received": 0
+    }
+   ],
+   "previousDays": [
+    {
+     "date": "2026-11-21",
+     "dow": "S",
+     "spent": 1550,
+     "received": 0
+    },
+    {
+     "date": "2026-11-22",
+     "dow": "S",
+     "spent": 1840,
+     "received": 0
+    },
+    {
+     "date": "2026-11-23",
+     "dow": "M",
+     "spent": 85,
+     "received": 0
+    },
+    {
+     "date": "2026-11-24",
+     "dow": "T",
+     "spent": 860,
+     "received": 0
+    },
+    {
+     "date": "2026-11-25",
+     "dow": "W",
+     "spent": 355,
+     "received": 0
+    },
+    {
+     "date": "2026-11-26",
+     "dow": "T",
+     "spent": 265,
+     "received": 0
+    },
+    {
+     "date": "2026-11-27",
+     "dow": "F",
+     "spent": 465,
+     "received": 0
+    },
+    {
+     "date": "2026-11-28",
+     "dow": "S",
+     "spent": 1670,
+     "received": 0
+    },
+    {
+     "date": "2026-11-29",
+     "dow": "S",
+     "spent": 1170,
+     "received": 0
+    },
+    {
+     "date": "2026-11-30",
+     "dow": "M",
+     "spent": 85,
+     "received": 0
+    }
+   ],
+   "appByAccount": [
+    {
+     "app": "Google Pay",
+     "Kotak Bank": 10,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 2,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Paytm",
+     "Kotak Bank": 7,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Samsung Pay",
+     "Kotak Bank": 0,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 1,
+     "Indian Overseas Bank": 0,
+     "Cash": 0
+    },
+    {
+     "app": "Without an app",
+     "Kotak Bank": 0,
+     "HDFC Bank": 1,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 0,
+     "Cash": 2
+    },
+    {
+     "app": "App not known",
+     "Kotak Bank": 0,
+     "HDFC Bank": 0,
+     "Kotak RuPay card": 0,
+     "Indian Overseas Bank": 1,
+     "Cash": 0
+    }
+   ],
+   "largest": [
+    {
+     "merchant": "K. Raman",
+     "date": "2026-12-01",
+     "amount": 12000,
+     "category": "Home",
+     "usualForCategory": 12000
+    },
+    {
+     "merchant": "Urban Threads",
+     "date": "2026-12-05",
+     "amount": 2499,
+     "category": "Shopping",
+     "usualForCategory": 640
+    },
+    {
+     "merchant": "Green Leaf Grocers",
+     "date": "2026-12-06",
+     "amount": 1436,
+     "category": "Groceries",
+     "usualForCategory": 780
+    },
+    {
+     "merchant": "Lakshmi Medicals",
+     "date": "2026-12-03",
+     "amount": 1249,
+     "category": "Health",
+     "usualForCategory": 370
+    },
+    {
+     "merchant": "Power board",
+     "date": "2026-12-07",
+     "amount": 1180,
+     "category": "Bills",
+     "usualForCategory": 399
+    }
+   ]
+  },
+  "lastWeek": {
+   "days": [
+    {
+     "date": "2026-12-07",
+     "dow": "M",
+     "spent": 1265,
+     "received": 0
+    },
+    {
+     "date": "2026-12-08",
+     "dow": "T",
+     "spent": 320,
+     "received": 0
+    },
+    {
+     "date": "2026-12-09",
+     "dow": "W",
+     "spent": 775,
+     "received": 4500
+    },
+    {
+     "date": "2026-12-10",
+     "dow": "T",
+     "spent": 624,
+     "received": 0
+    },
+    {
+     "date": "2026-12-11",
+     "dow": "F",
+     "spent": 586,
+     "received": 0
+    },
+    {
+     "date": "2026-12-12",
+     "dow": "S",
+     "spent": 2840,
+     "received": 0
+    },
+    {
+     "date": "2026-12-13",
+     "dow": "S",
+     "spent": 739,
+     "received": 0
+    }
+   ],
+   "spent": 7149
+  }
+ }
+}

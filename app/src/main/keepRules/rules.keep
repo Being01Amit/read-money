@@ -1,0 +1,4 @@
+# Keep rules for the release build. Room, Navigation, serialization and SQLCipher bring their own.
+# Line numbers stay readable in a crash report, without the file names.
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile

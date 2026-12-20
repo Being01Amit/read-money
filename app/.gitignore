@@ -1,0 +1,17 @@
+# Build output
+/build
+/release
+
+# Built packages and the mapping files that come with them
+*.apk
+*.aab
+mapping.txt
+output-metadata.json
+
+# Native build and local caches
+/.cxx
+/.externalNativeBuild
+/.kotlin
+/local.properties
+*.hprof
+*.log

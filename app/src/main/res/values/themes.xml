@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReadMoney" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+    </style>
+
+    <!-- Sheets and dialogs open by themselves. Android fades them out, because they close from many places. -->
+    <style name="WindowLeaves">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@anim/leave</item>
+    </style>
+</resources>

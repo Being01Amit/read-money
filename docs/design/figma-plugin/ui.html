@@ -1,0 +1,64 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { --page: #f2f5fc; --surface: #fff; --ink: #23307a; --text: #161d3f; --soft: #55608a; --rule: #c9d3ec; --ok: #0b7a5e; --bad: #b3261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--text); font: 13px/1.45 Inter, system-ui, sans-serif; }
+  header { padding: 16px 16px 8px; }
+  h1 { margin: 0 0 4px; font-size: 16px; }
+  p { margin: 0; color: var(--soft); }
+  ol { flex: 1; overflow: auto; margin: 8px 0 0; padding: 0; list-style: none; background: var(--surface); border-block: 1px solid var(--rule); }
+  li { display: flex; gap: 8px; padding: 7px 16px; border-bottom: 1px solid var(--rule); }
+  li span:first-child { flex: 1; }
+  li .why { display: block; color: var(--bad); font-size: 12px; }
+  .state { color: var(--soft); white-space: nowrap; }
+  .ok .state { color: var(--ok); } .fail .state { color: var(--bad); } .run .state { color: var(--ink); font-weight: 600; }
+  footer { padding: 12px 16px 16px; display: grid; gap: 8px; }
+  button { min-height: 40px; border-radius: 8px; border: 1px solid var(--ink); background: var(--ink); color: #fff; font: 600 13px/1 inherit; font-family: inherit; cursor: pointer; }
+  button.second { background: transparent; color: var(--ink); }
+  button:disabled { background: #dce3f8; border-color: #dce3f8; color: var(--soft); cursor: default; }
+  button:focus-visible { outline: 2px solid #e5a11c; outline-offset: 2px; }
+</style>
+<header>
+  <h1>Finish the Read Money design</h1>
+  <p id="info" role="status">Choose a Read Money design file from docs\design in your project folder.</p>
+</header>
+<ol id="steps" aria-live="polite"></ol>
+<footer>
+  <input id="pick" type="file" accept=".json,application/json" aria-label="Design file">
+  <button id="start" disabled>Build the design</button>
+  <button id="save" class="second" disabled>Save pictures and report</button>
+  <button id="copy" class="second" disabled>Copy report</button>
+</footer>
+<script>
+  const $ = id => document.getElementById(id), send = m => parent.postMessage({ pluginMessage: m }, '*');
+  const word = { wait: 'Waiting', run: 'Working…', ok: 'Done', fail: 'Failed' };
+  const other = 'That is not a Read Money design file. Choose one from docs\\design in your project folder.';
+  let files = [], total = 0, last = '';
+  $('copy').onclick = () => { const t = document.createElement('textarea'); t.value = last; document.body.append(t); t.select(); const ok = document.execCommand('copy'); t.remove(); $('info').textContent = ok ? 'Report copied. Paste it into the chat.' : 'Copying was blocked. Use Save pictures and report.'; };
+  $('pick').onchange = async () => { const f = $('pick').files[0]; $('start').disabled = true; if (!f) return; $('info').textContent = 'Reading the file…'; try { send({ type: 'design', design: JSON.parse(await f.text()) }); } catch (e) { $('info').textContent = other; } };
+  $('start').onclick = () => { $('start').disabled = true; $('save').disabled = true; $('info').textContent = 'Building. This can take a few minutes. Keep this tab open.'; setTimeout(() => send({ type: 'start' }), 50); };
+  $('save').onclick = () => { $('save').disabled = true; files = []; $('info').textContent = 'Preparing pictures…'; send({ type: 'save' }); };
+  // A plain zip without compression, so the plugin needs no library
+  const crcT = Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
+  const crc = b => { let c = 0xffffffff; for (let i = 0; i < b.length; i++) c = crcT[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  function zip(list) {
+    const enc = new TextEncoder(), parts = [], dir = []; let at = 0;
+    const head = (sig, f, extra) => { const v = new DataView(new ArrayBuffer(extra ? 46 : 30)); let o = 0; const w2 = x => { v.setUint16(o, x, true); o += 2; }, w4 = x => { v.setUint32(o, x, true); o += 4; }; w4(sig); if (extra) w2(20); w2(20); w2(0x800); w2(0); w2(0); w2(0x21); w4(f.crc); w4(f.data.length); w4(f.data.length); w2(f.name.length); w2(0); if (extra) { w2(0); w2(0); w2(0); w4(0); w4(f.at); } return new Uint8Array(v.buffer); };
+    for (const q of list) { const f = { name: enc.encode(q.name), data: q.bytes || enc.encode(q.text) }; f.crc = crc(f.data); f.at = at; const h = head(0x04034b50, f); parts.push(h, f.name, f.data); at += h.length + f.name.length + f.data.length; dir.push(f); }
+    const start = at; for (const f of dir) { const h = head(0x02014b50, f, true); parts.push(h, f.name); at += h.length + f.name.length; }
+    const e = new DataView(new ArrayBuffer(22)); e.setUint32(0, 0x06054b50, true); e.setUint16(8, dir.length, true); e.setUint16(10, dir.length, true); e.setUint32(12, at - start, true); e.setUint32(16, start, true); parts.push(new Uint8Array(e.buffer));
+    return new Blob(parts, { type: 'application/zip' });
+  }
+  onmessage = ev => {
+    const m = ev.data.pluginMessage; if (!m) return;
+    if (m.type === 'loaded') { $('start').disabled = !m.ok; $('info').textContent = !m.ok ? other : m.kind === 'pack' ? 'Ready: the pack “' + m.pack + '”. This adds its parts beside the finished screens and replaces only what this pack made before.' : 'Ready: the original design. This adds the missing screens and replaces only what this plugin made before.'; }
+    if (m.type === 'detail') $('info').textContent = m.text;
+    if (m.type === 'steps') $('steps').replaceChildren(...m.names.map(n => { const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span'); a.textContent = n; b.textContent = word.wait; b.className = 'state'; li.append(a, b); return li; }));
+    if (m.type === 'step') { const li = $('steps').children[m.i]; li.className = m.state; li.lastChild.textContent = word[m.state]; if (m.text) { const w = document.createElement('span'); w.className = 'why'; w.textContent = m.text; li.firstChild.append(w); } li.scrollIntoView({ block: 'nearest' }); }
+    if (m.type === 'done') { last = JSON.stringify(m.report); $('copy').disabled = false; $('info').textContent = m.failed ? m.failed + (m.failed === 1 ? ' step' : ' steps') + ' failed. Choose Save pictures and report so it can be fixed. You can run this again: it replaces only what it made.' : 'Finished. Now save the pictures and report, so the result can be checked.'; $('start').disabled = false; $('start').textContent = 'Build again'; $('save').disabled = false; }
+    if (m.type === 'files') total = m.total;
+    if (m.type === 'file') { files.push(m); $('info').textContent = 'Preparing pictures: ' + files.length + ' of ' + total; }
+    if (m.type === 'filesdone') { const a = document.createElement('a'); a.href = URL.createObjectURL(zip(files)); a.download = 'read-money-check.zip'; document.body.append(a); a.click(); a.remove(); $('info').textContent = 'Saved as read-money-check.zip.'; $('save').disabled = false; }
+  };
+</script>

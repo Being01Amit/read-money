@@ -1,0 +1,12 @@
+<!-- The passbook strip: days on a ruled line, with today in marigold. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#DCE3F8" android:pathData="M33,70v-13a4,4 0 0 1 8,0v13z" />
+    <path android:fillColor="#DCE3F8" android:pathData="M44.6,70v-28a4,4 0 0 1 8,0v28z" />
+    <path android:fillColor="#DCE3F8" android:pathData="M56.2,70v-19a4,4 0 0 1 8,0v19z" />
+    <path android:fillColor="#E5A11C" android:pathData="M67.8,70v-24a4,4 0 0 1 8,0v24z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M29,71.5h50a1.5,1.5 0 0 1 0,3h-50a1.5,1.5 0 0 1 0,-3z" />
+</vector>
