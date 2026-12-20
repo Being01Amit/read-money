@@ -10,6 +10,18 @@ Payments are recorded from the alerts your banks and payment apps show, and earl
 | `capture-test/` | Throwaway app that records which payment alerts the phone shows. Delete it when the test is over |
 | `docs/` | Requirements, design and plans |
 
+## Screens
+
+From the [Figma design](https://www.figma.com/design/lKSAEIro4nBS76hDe2S42H/Read-Money-%E2%80%93-App-Design?node-id=1-3).
+
+| Home | Transactions | Payment details | Add payment |
+|---|---|---|---|
+| <img src="docs/screens/home.png" width="200" alt="Home"> | <img src="docs/screens/transactions.png" width="200" alt="Transactions"> | <img src="docs/screens/payment.png" width="200" alt="Payment details"> | <img src="docs/screens/add-payment.png" width="200" alt="Add payment"> |
+
+| Review | Reports | Categories | Accounts |
+|---|---|---|---|
+| <img src="docs/screens/review.png" width="200" alt="Review"> | <img src="docs/screens/reports.png" width="200" alt="Reports"> | <img src="docs/screens/categories.png" width="200" alt="Categories"> | <img src="docs/screens/accounts.png" width="200" alt="Accounts"> |
+
 ## Two versions of the app
 
 | Version | Name on the phone | For |
